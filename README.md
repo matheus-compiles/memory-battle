@@ -1,37 +1,26 @@
-# TÍTULO DO PROJETO
+# Memory Battle
 
 `PPC-CC: PUC Poços de Caldas - Ciência da Computação`
 
-`Disciplina: NOME DA DISCIPLINA`
+`Disciplina: Engenharia de Aplicações Móveis`
 
-`20XX - Semestre XX`
+`2026 - Semestre 02`
 
 ## Integrantes
 
-- Jeff Bezos (Usuário GitHub - E-mail GitHub)
-- Bill Gates (Usuário GitHub - E-mail GitHub)
-- Larry Ellison (Usuário GitHub - E-mail GitHub)
-- Mark Zuckerberg (Usuário GitHub - E-mail GitHub)
+- Matheus Viana Martins
+- Wesley rodrigues Mendes
+- Lesidia Latore de Lima
+
 
 ## Professor
 
-- Mestre Yoda
-
-<BR/>
-<i>*Os conteúdos a serem entregues são alinhados conforme solicitado pelo(a) professor(a) da disciplina.</i>
+- Will Ricardo dos Santos Machado 
 
 
-# Documentação
 
-<a href="docs/README.md"> Documentação </a>
-
-
-# Apresentação
-
-<a href="presentation/README.md"> Apresentação </a>
+# Descrição
+Trabalho da Disciplina de Engenharia de Aplicações Móveis. O projeto é o Memory Batlle, um jogo da memória single-player em que o usuário joga contra o computador e pontua sempre que vence.
 
 
-# Código
-
-<a href="src/README.md"> Código Fonte</a>
 
